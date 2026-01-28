@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Flask</title>
+</head>
+<body>
+    <h1>Calculadora Simples</h1>
+    <form method="POST">
+        <input type="number" step="any" name="numero1" placeholder="Número 1" required>
+        <input type="number" step="any" name="numero2" placeholder="Número 2" required>
+        <select name="operacao">
+            <option value="somar">Somar</option>
+            <option value="subtrair">Subtrair</option>
+            <option value="multiplicar">Multiplicar</option>
+            <option value="dividir">Dividir</option>
+        </select>
+        <button type="submit">Calcular</button>
+    </form>
+
+    {% if resultado is not none %}
+        <h2>Resultado: {{ resultado }}</h2>
+    {% endif %}
+</body>
+</html>
